@@ -3,28 +3,27 @@
 <head>
 <meta charset="utf-8">
 <title>Fitness Sessions With Peter</title>
-<meta name="claude:search" content="A sample booking website for a personal trainer. Visitors choose a gym, a day and time, and fill in a short training form, then see payment options. A demo trainer view shows made-up client files with progress and session notes. Black and electric blue, with bold italic lettering and a large weight plate. Personal trainer landing page, appointment scheduler, client tracker.">
+<meta name="claude:search" content="A one-page website for a personal trainer. Visitors see how booking works, where they can train, session lengths and what to tell the trainer, then follow a button to book and pay on Square. Black and electric blue, with bold italic lettering and a large weight plate. Personal trainer landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Customize your fitness session with Peter. Pick the gym, the time and what you want to work on.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Kanit:ital,wght@0,600;1,700;1,800&display=swap">
+<meta name="description" content="Customize your fitness session with Peter. Pick the place, the time and what you want to work on.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231457e6'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23a9d4ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Kanit:ital,wght@0,600;1,700;1,800&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<p id="sampleBar">Sample page. Bookings stay on your device and nobody is contacted.</p>
+<p id="sampleBar" role="status">Sample page. Booking isn't connected yet.</p>
 
-<div id="site">
 <header>
   <a class="name" href="#top">With Peter</a>
-  <nav aria-label="Main"><a href="#book">Book</a><a href="#pay">Pay</a><a id="insta" href="#top">Instagram</a></nav>
+  <nav aria-label="Main"><a href="#book">Book</a><a href="#where">Where</a><a id="insta" href="#top">Instagram</a></nav>
 </header>
 
 <main>
 <section class="hero" id="top">
   <div class="words">
     <h1>Fitness Sessions With Peter</h1>
-    <p>Customize your fitness session. Pick the gym, pick the time, and tell Peter what you want to work on.</p>
+    <p>Customize your fitness session. Pick the place, pick the time, and tell Peter what you want to work on.</p>
     <a class="btn" href="#book">Book a session</a>
   </div>
   <svg class="plate" viewBox="0 0 600 600" role="img" aria-label="A blue weight plate loaded on a barbell">
@@ -52,96 +51,52 @@
 </section>
 
 <section class="book" id="book">
-  <div class="intro">
+  <div>
     <h2>Book your session</h2>
-    <p>Five short steps. Your answers go in your training file, so Peter can plan before you meet.</p>
-    <ol id="steps"><li>You</li><li>Where</li><li>When</li><li>Training</li><li>Check</li></ol>
+    <p>You book and pay on Square, a secure booking service. This page never sees your card or your details.</p>
+    <a class="btn big" id="bookBtn" href="#book">Book and pay on Square</a>
+    <p id="bookNote" role="status"></p>
   </div>
-
-  <form id="form" novalidate autocomplete="on">
-    <fieldset data-step="0">
-      <legend tabindex="-1">Have you trained with Peter before?</legend>
-      <div class="cards two" id="whoCards">
-        <label><input type="radio" name="client" id="c-new" value="new" checked><b>I'm new</b><span>Start a training file</span></label>
-        <label><input type="radio" name="client" id="c-back" value="returning"><b>I'm returning</b><span>Peter looks up my file</span></label>
-      </div>
-      <label class="f" for="name">Your name<input id="name" name="name" autocomplete="name" maxlength="80"></label>
-      <label class="f" for="phone">Phone number<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="24"></label>
-      <p class="hint returning">Use the same number as last time so Peter can match it to your file.<span class="demo"> To try it here, use sample client Maya's number: (951) 555-0142.</span></p>
-    </fieldset>
-
-    <fieldset data-step="1" hidden>
-      <legend tabindex="-1">Where do you want to train?</legend>
-      <div class="cards" id="places">
-        <label><input type="radio" name="place" id="p-main" value="main" checked><b id="mainName"></b><span id="mainDetail"></span></label>
-        <label><input type="radio" name="place" id="p-gym" value="gym"><b>A different gym</b><span>Another EoS, or any gym</span></label>
-        <label><input type="radio" name="place" id="p-other" value="other"><b>Somewhere else</b><span>A park, your home, your building</span></label>
-      </div>
-      <div id="whereBox" hidden>
-        <label class="f" for="where"><span id="whereLabel">Which one?</span><input id="where" name="where" maxlength="140"></label>
-      </div>
-    </fieldset>
-
-    <fieldset data-step="2" hidden>
-      <legend tabindex="-1">When works for you?</legend>
-      <p class="q">Session length</p><div class="chips" id="lengths"></div>
-      <p class="q">Day</p><div class="days" id="days"></div>
-      <p class="q">Start time</p><div class="chips" id="times" aria-live="polite"></div>
-      <p class="hint demo">These times are samples until Peter sets his real hours.</p>
-    </fieldset>
-
-    <fieldset data-step="3" hidden>
-      <legend tabindex="-1">What should Peter plan for?</legend>
-      <div class="new">
-        <p class="q">Your main goal</p><div class="chips" id="goals"></div>
-        <p class="q">Your experience</p><div class="chips" id="levels"></div>
-      </div>
-      <label class="f returning" for="since">How has training gone since last time?<textarea id="since" name="since" rows="3" maxlength="600"></textarea></label>
-      <p class="q">Focus for this session <small>Pick any</small></p><div class="chips" id="focus"></div>
-      <p class="q new">How do you like to be coached?</p><div class="chips new" id="styles"></div>
-      <label class="f" for="notes">Anything to work around, or special requests? <small>Optional</small><textarea id="notes" name="notes" rows="3" maxlength="600"></textarea></label>
-      <p class="hint">Keep it general, such as "easy on my left knee". Please leave out medical details.</p>
-    </fieldset>
-
-    <fieldset data-step="4" hidden>
-      <legend tabindex="-1">Does this look right?</legend>
-      <dl id="review"></dl>
-    </fieldset>
-
-    <p id="err" role="alert"></p>
-    <div class="row" id="moves"><button type="button" class="btn ghost" id="back">Back</button><button type="submit" class="btn" id="next">Next</button></div>
-  </form>
-
-  <div id="done" tabindex="-1" hidden></div>
+  <ol>
+    <li><b>Choose your session</b><span>Pick the length and the place.</span></li>
+    <li><b>Choose your time</b><span>Pick from the times Peter has open.</span></li>
+    <li><b>Pay to confirm</b><span>You pay in full when you book, and your spot is held.</span></li>
+  </ol>
 </section>
 
-<section class="pay" id="pay">
-  <div><h2>Pay Peter directly</h2>
-  <p>Choose the app you already use. You pay Peter there. This page never asks for card or bank details.</p>
-  <dl id="prices"></dl></div>
-  <div><ul id="payList"></ul><p id="payNote" role="status"></p></div>
+<section class="where" id="where">
+  <h2>Train where it works for you</h2>
+  <ul>
+    <li><b>EoS on Eucalyptus</b><span>27220 Eucalyptus Ave, Moreno Valley</span></li>
+    <li><b>A different gym</b><span>Another EoS, or any gym. Tell Peter which one.</span></li>
+    <li><b>Somewhere else</b><span>A park, your home or your building. Tell Peter where.</span></li>
+  </ul>
+</section>
+
+<section class="plan">
+  <div>
+    <h2>Sessions</h2>
+    <dl id="prices"></dl>
+    <p id="cancel"></p>
+  </div>
+  <div>
+    <h2>Help Peter plan</h2>
+    <p>Have these ready when you book:</p>
+    <ul>
+      <li>Your main goal</li>
+      <li>How much you train now, or how it has gone since last time</li>
+      <li>What you want to focus on, such as legs, core or form</li>
+      <li>Anything to work around, such as "easy on my left knee"</li>
+    </ul>
+    <p>Coming back? Use the same phone number and email so Peter can find your history.</p>
+  </div>
 </section>
 </main>
 
 <footer>
   <p>Check with your doctor before starting a new exercise program.</p>
   <p>This page isn't run by or affiliated with EoS Fitness.</p>
-  <p class="demo"><a href="#peters-view">See Peter's view (demo)</a></p>
 </footer>
-</div>
-
-<div id="desk" hidden>
-  <header><span class="name">Peter's view</span><nav aria-label="Peter's view"><a href="#book">Back to the page</a></nav></header>
-  <main>
-    <p class="lead">This is the private side, where Peter looks up a client before a session. The three clients marked "sample" are made up. In the finished version only Peter can sign in to it.</p>
-    <section><h2>Upcoming sessions</h2><ul id="upcoming"></ul></section>
-    <section class="files">
-      <div><h2>Client files</h2><label class="f" for="find">Find by name or phone<input id="find" type="search" autocomplete="off"></label><ul id="people"></ul></div>
-      <article id="file" tabindex="-1" aria-label="Client file"></article>
-    </section>
-    <p><button type="button" class="btn ghost" id="reset">Clear my test bookings and notes</button> <span id="resetNote" role="status"></span></p>
-  </main>
-</div>
 
 <script src="content.js"></script>
 <script src="app.js"></script>
