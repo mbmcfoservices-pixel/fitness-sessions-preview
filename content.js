@@ -17,7 +17,11 @@ window.SITE = {
   // While it is empty, the page says it is a sample and the button books nothing.
   bookingLink: "",
 
-  // Peter's Instagram link, such as "https://www.instagram.com/hishandle/"
-  // It shows as a small @handle at the top. Leave it empty to show none once booking is live.
-  instagram: "",
+  slogan: "Motivation is a key to success",
+
+  // Shown on the page for everyone. Leave it empty to take it off.
+  phone: "(951) 478-2142",
+
+  // Just the name, without the @. Leave it empty to take it off.
+  instagram: "utf_fitness",
 };

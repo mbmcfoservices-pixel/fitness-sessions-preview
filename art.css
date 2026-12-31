@@ -1,0 +1,8 @@
+.word text{font:400 340px Anton,Impact,"Arial Narrow",sans-serif;text-anchor:middle;fill:#eef5ff}
+.word .two{fill:#3d92ff}
+.word{overflow:visible;display:block}
+.s0{transform:translate(-6px,8px)}.s1{transform:translate(6px,-20px)}.s2{transform:translate(-4px,20px)}.s3{transform:translate(8px,-10px)}
+.glow{fill:#05070c}.hot{fill:#4fa0ff}.core{fill:#fff}
+.beast{overflow:visible;display:block}
+.fur{fill:url(#furG)}.ear{fill:#04070d}.plane{fill:#1a2f54}.cheek{fill:#101d35}.bridge{fill:#1c335c}.pad{fill:#182b4d}.mouth{fill:#010207}.fang{fill:#eef5ff}.nose{fill:#070b14}.shine{fill:#4a79b8}.socket{fill:#02040a}.brow{fill:#223d6d}
+.hair{stroke:#a9d4ff;stroke-width:1.6;opacity:.6;fill:none}.rim{fill:none;stroke:url(#rimG);stroke-width:5;stroke-linejoin:round}
