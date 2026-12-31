@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preview picture source</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Source for link-preview.png (1200 x 630) and, with #icon, icon-180.png (180 x 180). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@1,800&display=swap">
+<style>
+body{margin:0;width:1200px;height:630px;position:relative;overflow:hidden;background:#06080c}
+h1{position:absolute;left:64px;top:128px;margin:0;font:italic 800 112px/1.08 Kanit,"Arial Black",Arial,sans-serif;color:#a9d4ff}
+.plate{position:absolute;left:660px;top:45px;width:540px;height:540px}
+.stamp text{font:italic 800 39px Kanit,"Arial Black",sans-serif;letter-spacing:5px;fill:#d9ebff;text-anchor:middle}
+.icon{width:180px;height:180px}
+.icon h1,.icon .stamp{display:none}
+.icon .plate{left:12px;top:12px;width:156px;height:156px}
+</style>
+</head>
+<body>
+<h1>Fitness<br>Sessions<br>With Peter</h1>
+<svg class="plate" viewBox="0 0 600 600" role="img" aria-label="A blue weight plate loaded on a barbell">
+    <defs>
+      <linearGradient id="rub" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f86ff"/><stop offset="1" stop-color="#0a3fc4"/></linearGradient>
+      <linearGradient id="dish" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b46cf"/><stop offset="1" stop-color="#1e74ff"/></linearGradient>
+      <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3f8ff"/><stop offset=".5" stop-color="#8fa6c4"/><stop offset="1" stop-color="#43546d"/></linearGradient>
+      <path id="arcT" d="M95 300a205 205 0 0 1 410 0"/><path id="arcB" d="M62 300a238 238 0 0 0 476 0"/>
+    </defs>
+    <circle cx="322" cy="318" r="276" fill="#05133a"/>
+    <circle cx="300" cy="300" r="284" fill="url(#rub)"/>
+    <path d="M22 262A281 281 0 0 1 392 34" fill="none" stroke="#a9d2ff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="300" cy="300" r="262" fill="none" stroke="#0a37a8" stroke-width="4"/>
+    <circle cx="300" cy="300" r="176" fill="#0834a3"/>
+    <circle cx="304" cy="304" r="168" fill="url(#dish)"/>
+    <g class="stamp"><text><textPath href="#arcT" startOffset="50%">FITNESS SESSIONS</textPath></text><text><textPath href="#arcB" startOffset="50%">WITH PETER</textPath></text></g>
+    <circle cx="306" cy="308" r="98" fill="#062a86"/>
+    <circle cx="300" cy="300" r="94" fill="url(#steel)"/>
+    <circle cx="300" cy="300" r="70" fill="#1a2536"/>
+    <circle cx="300" cy="300" r="60" fill="url(#steel)"/>
+    <circle cx="300" cy="300" r="42" fill="#5d718e"/>
+    <circle cx="297" cy="297" r="36" fill="url(#steel)"/>
+    <g fill="#24324a"><circle cx="300" cy="218" r="6"/><circle cx="371" cy="341" r="6"/><circle cx="229" cy="341" r="6"/></g>
+  </svg>
+<script>if (location.hash === '#icon') document.body.className = 'icon';</script>
+</body>
+</html>
