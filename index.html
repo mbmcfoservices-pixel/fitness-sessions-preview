@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Fitness Sessions With Peter</title>
-<meta name="claude:search" content="A one-page website for a personal trainer. Visitors see how booking works, where they can train, session lengths and what to tell the trainer, then follow a button to book and pay on Square. Black and electric blue, with bold italic lettering and a large weight plate. Personal trainer landing page.">
+<meta name="claude:search" content="A one-page website for a personal trainer. Current and new clients see how booking works, where they can train and what to tell the trainer, then follow a button to book their own session on Square. Black and electric blue, with bold italic lettering and a large weight plate. Personal trainer landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Customize your fitness session with Peter. Pick the place, the time and what you want to work on.">
@@ -16,14 +16,15 @@
 
 <header>
   <a class="name" href="#top">With Peter</a>
-  <nav aria-label="Main"><a href="#book">Book</a><a href="#where">Where</a><a id="insta" href="#top">Instagram</a></nav>
+  <nav aria-label="Main"><a href="#book">Book</a><a href="#where">Where</a></nav>
+  <a id="insta">@instagram-handle</a>
 </header>
 
 <main>
 <section class="hero" id="top">
   <div class="words">
     <h1>Fitness Sessions With Peter</h1>
-    <p>Customize your fitness session. Pick the place, pick the time, and tell Peter what you want to work on.</p>
+    <p>Customize your fitness session. Already training with Peter or just starting, book your own time here.</p>
     <a class="btn" href="#book">Book a session</a>
   </div>
   <svg class="plate" viewBox="0 0 600 600" role="img" aria-label="A blue weight plate loaded on a barbell">
@@ -53,14 +54,14 @@
 <section class="book" id="book">
   <div>
     <h2>Book your session</h2>
-    <p>You book and pay on Square, a secure booking service. This page never sees your card or your details.</p>
-    <a class="btn big" id="bookBtn" href="#book">Book and pay on Square</a>
+    <p>For current clients, and new clients with this link. Booking happens on Square, so this page never collects your details.</p>
+    <a class="btn big" id="bookBtn" href="#book">Book on Square</a>
     <p id="bookNote" role="status"></p>
   </div>
   <ol>
     <li><b>Choose your session</b><span>Pick the length and the place.</span></li>
     <li><b>Choose your time</b><span>Pick from the times Peter has open.</span></li>
-    <li><b>Pay to confirm</b><span>You pay in full when you book, and your spot is held.</span></li>
+    <li><b>Confirm your booking</b><span>Check the details and finish on Square.</span></li>
   </ol>
 </section>
 
@@ -75,21 +76,16 @@
 
 <section class="plan">
   <div>
-    <h2>Sessions</h2>
-    <dl id="prices"></dl>
-    <p id="cancel"></p>
-  </div>
-  <div>
     <h2>Help Peter plan</h2>
-    <p>Have these ready when you book:</p>
-    <ul>
-      <li>Your main goal</li>
-      <li>How much you train now, or how it has gone since last time</li>
-      <li>What you want to focus on, such as legs, core or form</li>
-      <li>Anything to work around, such as "easy on my left knee"</li>
-    </ul>
-    <p>Coming back? Use the same phone number and email so Peter can find your history.</p>
+    <p>New here? Think these over before your first session, so Peter knows how to train you.</p>
+    <p>Coming back? Book with the same phone number and email so Peter can match you to your history.</p>
   </div>
+  <ul>
+    <li>Your main goal</li>
+    <li>How much you train now, or how it has gone since last time</li>
+    <li>What you want to focus on, such as legs, core or form</li>
+    <li>Anything to work around, such as "easy on my left knee"</li>
+  </ul>
 </section>
 </main>
 

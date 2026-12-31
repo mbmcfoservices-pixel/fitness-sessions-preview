@@ -7,7 +7,7 @@
     3. Lines starting with // are notes. The page ignores them.
 
   This page is public. Never put client names, phone numbers or notes here.
-  Clients, bookings and payments all live in Peter's own Square account.
+  Clients, bookings, prices and payments all live in Peter's own Square account.
   ======================================================================
 */
 window.SITE = {
@@ -18,15 +18,6 @@ window.SITE = {
   bookingLink: "",
 
   // Peter's Instagram link, such as "https://www.instagram.com/hishandle/"
+  // It shows as a small @handle at the top. Leave it empty to show none once booking is live.
   instagram: "",
-
-  // Session lengths and prices, such as "$50". Keep them the same as in Square.
-  sessions: [
-    { name: "30 minutes", price: "" },
-    { name: "60 minutes", price: "" },
-    { name: "90 minutes", price: "" },
-  ],
-
-  // Peter's cancellation policy, in his words. Keep it the same as in Square.
-  cancellation: "",
 };
